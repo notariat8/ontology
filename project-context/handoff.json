@@ -1,0 +1,820 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\notariat8\\ontology"
+  ],
+  "scope": "D:\\srv\\github\\ofunk\\notariat8\\ontology",
+  "files": [
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/0025571cf56d-pull_request_template.md",
+      "target": "documents/0025571cf56d-pull_request_template.md",
+      "sha256": "eefd91665bc09d683feab9bc47fbe2e0d2313c0ff8f9948ccce6e2639116351a",
+      "bytes": 1038
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/15c33afaf6e6-README.md",
+      "target": "documents/15c33afaf6e6-README.md",
+      "sha256": "37011776828299f0b42e7f0db7ed3487aeabc5b37fb57c561327cf7803973fc8",
+      "bytes": 3560,
+      "originalSha256": "03e40e73b689b83946f8c058836a0ec2530de7bec490493be880b2929d28ab0c",
+      "linkRebasing": [
+        {
+          "from": "adoption-familienrechtliche-erklaerungen/ontology.ttl",
+          "to": "../../cases/adoption-familienrechtliche-erklaerungen/ontology.ttl"
+        },
+        {
+          "from": "adoption-familienrechtliche-erklaerungen/README.md",
+          "to": "../../cases/adoption-familienrechtliche-erklaerungen/README.md"
+        },
+        {
+          "from": "bautraegervertrag/ontology.ttl",
+          "to": "../../cases/bautraegervertrag/ontology.ttl"
+        },
+        {
+          "from": "bautraegervertrag/README.md",
+          "to": "../../cases/bautraegervertrag/README.md"
+        },
+        {
+          "from": "ehevertrag-scheidungsfolgenvereinbarung/ontology.ttl",
+          "to": "../../cases/ehevertrag-scheidungsfolgenvereinbarung/ontology.ttl"
+        },
+        {
+          "from": "ehevertrag-scheidungsfolgenvereinbarung/README.md",
+          "to": "../../cases/ehevertrag-scheidungsfolgenvereinbarung/README.md"
+        },
+        {
+          "from": "erbausschlagung/ontology.ttl",
+          "to": "../../cases/erbausschlagung/ontology.ttl"
+        },
+        {
+          "from": "erbausschlagung/README.md",
+          "to": "../../cases/erbausschlagung/README.md"
+        },
+        {
+          "from": "erbscheinsantrag-nachlass/ontology.ttl",
+          "to": "../../cases/erbscheinsantrag-nachlass/ontology.ttl"
+        },
+        {
+          "from": "erbscheinsantrag-nachlass/README.md",
+          "to": "../../cases/erbscheinsantrag-nachlass/README.md"
+        },
+        {
+          "from": "geschaeftsanteilsuebertragung-gmbh/ontology.ttl",
+          "to": "../../cases/geschaeftsanteilsuebertragung-gmbh/ontology.ttl"
+        },
+        {
+          "from": "geschaeftsanteilsuebertragung-gmbh/README.md",
+          "to": "../../cases/geschaeftsanteilsuebertragung-gmbh/README.md"
+        },
+        {
+          "from": "gesellschafterbeschluss-gmbh-ug/ontology.ttl",
+          "to": "../../cases/gesellschafterbeschluss-gmbh-ug/ontology.ttl"
+        },
+        {
+          "from": "gesellschafterbeschluss-gmbh-ug/README.md",
+          "to": "../../cases/gesellschafterbeschluss-gmbh-ug/README.md"
+        },
+        {
+          "from": "grundschuld-hypothekenbestellung/ontology.ttl",
+          "to": "../../cases/grundschuld-hypothekenbestellung/ontology.ttl"
+        },
+        {
+          "from": "grundschuld-hypothekenbestellung/README.md",
+          "to": "../../cases/grundschuld-hypothekenbestellung/README.md"
+        },
+        {
+          "from": "handelsregisteranmeldung/ontology.ttl",
+          "to": "../../cases/handelsregisteranmeldung/ontology.ttl"
+        },
+        {
+          "from": "handelsregisteranmeldung/README.md",
+          "to": "../../cases/handelsregisteranmeldung/README.md"
+        },
+        {
+          "from": "immobilienkaufvertrag/ontology.ttl",
+          "to": "../../cases/immobilienkaufvertrag/ontology.ttl"
+        },
+        {
+          "from": "immobilienkaufvertrag/README.md",
+          "to": "../../cases/immobilienkaufvertrag/README.md"
+        },
+        {
+          "from": "loeschungsbewilligung-grundbuchloeschung/ontology.ttl",
+          "to": "../../cases/loeschungsbewilligung-grundbuchloeschung/ontology.ttl"
+        },
+        {
+          "from": "loeschungsbewilligung-grundbuchloeschung/README.md",
+          "to": "../../cases/loeschungsbewilligung-grundbuchloeschung/README.md"
+        },
+        {
+          "from": "online-gmbh-gruendung/ontology.ttl",
+          "to": "../../cases/online-gmbh-gruendung/ontology.ttl"
+        },
+        {
+          "from": "online-gmbh-gruendung/README.md",
+          "to": "../../cases/online-gmbh-gruendung/README.md"
+        },
+        {
+          "from": "pflichtteilsverzicht-erbverzicht/ontology.ttl",
+          "to": "../../cases/pflichtteilsverzicht-erbverzicht/ontology.ttl"
+        },
+        {
+          "from": "pflichtteilsverzicht-erbverzicht/README.md",
+          "to": "../../cases/pflichtteilsverzicht-erbverzicht/README.md"
+        },
+        {
+          "from": "schenkungsvertrag-uebertragungsvertrag/ontology.ttl",
+          "to": "../../cases/schenkungsvertrag-uebertragungsvertrag/ontology.ttl"
+        },
+        {
+          "from": "schenkungsvertrag-uebertragungsvertrag/README.md",
+          "to": "../../cases/schenkungsvertrag-uebertragungsvertrag/README.md"
+        },
+        {
+          "from": "teilungserklaerung-weg/ontology.ttl",
+          "to": "../../cases/teilungserklaerung-weg/ontology.ttl"
+        },
+        {
+          "from": "teilungserklaerung-weg/README.md",
+          "to": "../../cases/teilungserklaerung-weg/README.md"
+        },
+        {
+          "from": "testament-erbvertrag/ontology.ttl",
+          "to": "../../cases/testament-erbvertrag/ontology.ttl"
+        },
+        {
+          "from": "testament-erbvertrag/README.md",
+          "to": "../../cases/testament-erbvertrag/README.md"
+        },
+        {
+          "from": "unterschriftsbeglaubigung/ontology.ttl",
+          "to": "../../cases/unterschriftsbeglaubigung/ontology.ttl"
+        },
+        {
+          "from": "unterschriftsbeglaubigung/README.md",
+          "to": "../../cases/unterschriftsbeglaubigung/README.md"
+        },
+        {
+          "from": "vereinsregisteranmeldung/ontology.ttl",
+          "to": "../../cases/vereinsregisteranmeldung/ontology.ttl"
+        },
+        {
+          "from": "vereinsregisteranmeldung/README.md",
+          "to": "../../cases/vereinsregisteranmeldung/README.md"
+        },
+        {
+          "from": "vollmacht-immobilien-gesellschaftsgeschaefte/ontology.ttl",
+          "to": "../../cases/vollmacht-immobilien-gesellschaftsgeschaefte/ontology.ttl"
+        },
+        {
+          "from": "vollmacht-immobilien-gesellschaftsgeschaefte/README.md",
+          "to": "../../cases/vollmacht-immobilien-gesellschaftsgeschaefte/README.md"
+        },
+        {
+          "from": "vorsorgevollmacht-patientenverfuegung/ontology.ttl",
+          "to": "../../cases/vorsorgevollmacht-patientenverfuegung/ontology.ttl"
+        },
+        {
+          "from": "vorsorgevollmacht-patientenverfuegung/README.md",
+          "to": "../../cases/vorsorgevollmacht-patientenverfuegung/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/1b2e65bcd04d-README.md",
+      "target": "documents/1b2e65bcd04d-README.md",
+      "sha256": "bb0879f73c9576c8e906139974247fc89572d60f2a55fa65f98fe0f23e32f2d8",
+      "bytes": 3466,
+      "originalSha256": "67b0d01f76bf83baa3323af107530bfd0c5e17895cfafae102ddfa2e005d9e17",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/vereinsregisteranmeldung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/vereinsregisteranmeldung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/1fd282632e67-README.md",
+      "target": "documents/1fd282632e67-README.md",
+      "sha256": "e99ef9684b04f502eec697d81ab56bc746db962b3008f06229eeacb02aabf96d",
+      "bytes": 3629,
+      "originalSha256": "a44cec1d0fdb3913da7f1e8e0a6840a7805f699edbf78ff5fef4ba3581ce4f14",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/gesellschafterbeschluss-gmbh-ug/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/gesellschafterbeschluss-gmbh-ug/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/291f31cb6b30-README.md",
+      "target": "documents/291f31cb6b30-README.md",
+      "sha256": "6758644a1e76cb0872bcce33feee129e58f1ecbbf2d73eca6835af9b1cc27d7c",
+      "bytes": 3794,
+      "originalSha256": "2686eb8069504eac0f17b197d02d955a10190033fac39bcdce776853733caf51",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/immobilienkaufvertrag/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/immobilienkaufvertrag/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/483725383b1c-editor-datenvertrag.md",
+      "target": "documents/483725383b1c-editor-datenvertrag.md",
+      "sha256": "d4bf1ac11be100af4a066d8c0f2bfcd94d49c3e3563b0b541064e9f9d9a14918",
+      "bytes": 1645
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/54577339e938-README.md",
+      "target": "documents/54577339e938-README.md",
+      "sha256": "0b822e9fa981f7cc10908438bafa4e737f5f4d8970a69d8dcbde54d5876defdb",
+      "bytes": 3580,
+      "originalSha256": "1ec4e34a50873771e7a282cc6004f9c247c6c939c16fde756538e032aaf93077",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/handelsregisteranmeldung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/handelsregisteranmeldung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/5590f9e41a44-README.md",
+      "target": "documents/5590f9e41a44-README.md",
+      "sha256": "43442911cf45c4efef9444f82ac3c59bdf26787f081420a13165855c50e8b761",
+      "bytes": 3551,
+      "originalSha256": "799a2ded315bae741972801f0b6a20f3da4b949f4bdcb1bb1a680f95a6136a5a",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/adoption-familienrechtliche-erklaerungen/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/adoption-familienrechtliche-erklaerungen/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/59902de7ac8c-README.md",
+      "target": "documents/59902de7ac8c-README.md",
+      "sha256": "33db16d36095ff49b6a667ff443e5ca37cce33fe87c45f7358fcb14c1eabe84e",
+      "bytes": 3501,
+      "originalSha256": "57bb720ed57d9e16448193859be74150dda672d1e46801c626e906ac742d0e3f",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/pflichtteilsverzicht-erbverzicht/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/pflichtteilsverzicht-erbverzicht/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/5f45e9120bf2-README.md",
+      "target": "documents/5f45e9120bf2-README.md",
+      "sha256": "f6f69bd15b4ebcd0c53bd80d2cbfd7cb2000be45486b34d0243679046332a61b",
+      "bytes": 3675,
+      "originalSha256": "f9dcf442247a95e4dad959b9b8ad2c55b01395a8dfd8478ceab0ac5d38b6ee36",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/geschaeftsanteilsuebertragung-gmbh/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/geschaeftsanteilsuebertragung-gmbh/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/61f14f416e1b-README.md",
+      "target": "documents/61f14f416e1b-README.md",
+      "sha256": "d26f3870b647a2f9b8996611912b0e26247e9f83abc7eac52e2e530574cdfb3e",
+      "bytes": 3633,
+      "originalSha256": "7c6f0298467db9be3e50fbde12c89c06bbc3a200df633e59a144796dc82fbdad",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/loeschungsbewilligung-grundbuchloeschung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/loeschungsbewilligung-grundbuchloeschung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/66f7265c5d87-shapes.ttl",
+      "target": "documents/66f7265c5d87-shapes.ttl",
+      "sha256": "c3cf6f30196503b1d6d00e20af3d0e61bfb26f9f54d5c979328b2e777838ea4a",
+      "bytes": 4899
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/6dc98560840a-README.md",
+      "target": "documents/6dc98560840a-README.md",
+      "sha256": "58b9455c8bd7b72d672c935b8cf1a8da8b6d82744548b159825cebe6b1e13374",
+      "bytes": 3731,
+      "originalSha256": "81d715bbb9bc5a19ab4037fb871eadc1c8f2742d6c84d7537efd1c90e4ad0a59",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/vollmacht-immobilien-gesellschaftsgeschaefte/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/vollmacht-immobilien-gesellschaftsgeschaefte/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/761e9e6bc563-instructions.ttl",
+      "target": "documents/761e9e6bc563-instructions.ttl",
+      "sha256": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "bytes": 2207
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/7f7b56d4ce21-README.md",
+      "target": "documents/7f7b56d4ce21-README.md",
+      "sha256": "7fbb49426012057c0407ec31122ad7093fe7229f877844506b98c75a6146690b",
+      "bytes": 3573,
+      "originalSha256": "171e945453f7c721b49b94d360a6fa966b1db7b3ba30fc29933dd88f01caf9c6",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/teilungserklaerung-weg/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/teilungserklaerung-weg/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/8a429b8234b2-architekturentscheidung-2026-09-26.md",
+      "target": "documents/8a429b8234b2-architekturentscheidung-2026-09-26.md",
+      "sha256": "c6c076ece2ffc5f53712c9d2655ac9e1a1512aa17ecf1bdf0f39efb01d35b102",
+      "bytes": 13405
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/929127fb999b-README.md",
+      "target": "documents/929127fb999b-README.md",
+      "sha256": "fd522e77fae263bcf8ffd4ec10787849533374394edfabf1cf2b7159c0801b7b",
+      "bytes": 3763,
+      "originalSha256": "e0ea6264af43c6fae71545f30896e31fabe98774a1899abae51162470d988c63",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/online-gmbh-gruendung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/online-gmbh-gruendung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/9f517efa4bab-knowledge.ttl",
+      "target": "documents/9f517efa4bab-knowledge.ttl",
+      "sha256": "f03248617d2a975eb99b227a8d91497db29d2764d7e10368096b0da8c419763a",
+      "bytes": 32446,
+      "originalSha256": "7120ca22a459537956ef844a84f8245aae57b5a1558146d158e3de817d0f0357",
+      "linkRebasing": [
+        {
+          "from": "cases/README.md",
+          "to": "../../cases/README.md"
+        },
+        {
+          "from": "ontology/core.ttl",
+          "to": "../../ontology/core.ttl"
+        },
+        {
+          "from": "docs/architekturentscheidung-2026-09-26.md",
+          "to": "../../docs/architekturentscheidung-2026-09-26.md"
+        },
+        {
+          "from": "catalog/nac-baseline.json",
+          "to": "../../catalog/nac-baseline.json"
+        },
+        {
+          "from": "ontology/core.ttl",
+          "to": "../../ontology/core.ttl"
+        },
+        {
+          "from": "catalog/nac-usecases.ttl",
+          "to": "../../catalog/nac-usecases.ttl"
+        },
+        {
+          "from": "catalog/nac-baseline.json",
+          "to": "../../catalog/nac-baseline.json"
+        },
+        {
+          "from": "cases/README.md",
+          "to": "../../cases/README.md"
+        },
+        {
+          "from": "docs/architekturentscheidung-2026-09-26.md",
+          "to": "../../docs/architekturentscheidung-2026-09-26.md"
+        },
+        {
+          "from": "requirements.txt",
+          "to": "../../requirements.txt"
+        },
+        {
+          "from": "docs/editor-datenvertrag.md",
+          "to": "../../docs/editor-datenvertrag.md"
+        },
+        {
+          "from": ".github/pull_request_template.md",
+          "to": "../../.github/pull_request_template.md"
+        },
+        {
+          "from": "cases/README.md",
+          "to": "../../cases/README.md"
+        },
+        {
+          "from": "scripts/bootstrap_from_nac.py",
+          "to": "../../scripts/bootstrap_from_nac.py"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        },
+        {
+          "from": "catalog/nac-baseline.json",
+          "to": "../../catalog/nac-baseline.json"
+        },
+        {
+          "from": "ontology/core.ttl",
+          "to": "../../ontology/core.ttl"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "9f517efa4bab-knowledge.ttl"
+        },
+        {
+          "from": "rdf/README.md",
+          "to": "a62ee4866b84-README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/a62ee4866b84-README.md",
+      "target": "documents/a62ee4866b84-README.md",
+      "sha256": "86c4e83c53227ff7a0b49aa2e147a5e8e7557b4f0dabd22c36327d10f20a2317",
+      "bytes": 1295,
+      "originalSha256": "23d4fc48b1ed4cabfb1c609cb166f1afef21428f49d540c967cd697917924fbe",
+      "linkRebasing": [
+        {
+          "from": "knowledge.ttl",
+          "to": "9f517efa4bab-knowledge.ttl"
+        },
+        {
+          "from": "output-paths.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "migration-baseline.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        },
+        {
+          "from": "project.json",
+          "to": null,
+          "reason": "Historical source is not part of this published repository snapshot"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/aa3a63e291f0-README.md",
+      "target": "documents/aa3a63e291f0-README.md",
+      "sha256": "c2689019f1e61391fd80ca3751ac4111749d3a7d0b6fa5e19bd83d62f7f431c7",
+      "bytes": 3476,
+      "originalSha256": "d396e97d5890309c35a5e9c9ce0ee1e8f2a22e40265ca402fc195be8a0f4b19b",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/testament-erbvertrag/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/testament-erbvertrag/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/b3c50f78c069-README.md",
+      "target": "documents/b3c50f78c069-README.md",
+      "sha256": "a0993e028b19560fdf9984e73d4e123b6801e688b84c673ab0bcf7f5aaf77195",
+      "bytes": 6971,
+      "originalSha256": "6ad0d9d2eb8d406c597a0487fe9cd51e1de44af713bb1f3deb8b8ae4111769fd",
+      "linkRebasing": [
+        {
+          "from": "cases/README.md",
+          "to": "../../cases/README.md"
+        },
+        {
+          "from": "ontology/core.ttl",
+          "to": "../../ontology/core.ttl"
+        },
+        {
+          "from": "docs/architekturentscheidung-2026-09-26.md",
+          "to": "../../docs/architekturentscheidung-2026-09-26.md"
+        },
+        {
+          "from": "catalog/nac-baseline.json",
+          "to": "../../catalog/nac-baseline.json"
+        },
+        {
+          "from": "ontology/core.ttl",
+          "to": "../../ontology/core.ttl"
+        },
+        {
+          "from": "catalog/nac-usecases.ttl",
+          "to": "../../catalog/nac-usecases.ttl"
+        },
+        {
+          "from": "catalog/nac-baseline.json",
+          "to": "../../catalog/nac-baseline.json"
+        },
+        {
+          "from": "cases/README.md",
+          "to": "../../cases/README.md"
+        },
+        {
+          "from": "docs/architekturentscheidung-2026-09-26.md",
+          "to": "../../docs/architekturentscheidung-2026-09-26.md"
+        },
+        {
+          "from": "requirements.txt",
+          "to": "../../requirements.txt"
+        },
+        {
+          "from": "docs/editor-datenvertrag.md",
+          "to": "../../docs/editor-datenvertrag.md"
+        },
+        {
+          "from": ".github/pull_request_template.md",
+          "to": "../../.github/pull_request_template.md"
+        },
+        {
+          "from": "cases/README.md",
+          "to": "../../cases/README.md"
+        },
+        {
+          "from": "scripts/bootstrap_from_nac.py",
+          "to": "../../scripts/bootstrap_from_nac.py"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        },
+        {
+          "from": "NOTICE",
+          "to": "../../NOTICE"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/b61f074c46c0-AGENTS.md",
+      "target": "documents/b61f074c46c0-AGENTS.md",
+      "sha256": "97863c7a95bb55ce02ef2e306cb0c4e821a88074e95d5af230d398f4763b7060",
+      "bytes": 1119
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/c7ea8dc22570-README.md",
+      "target": "documents/c7ea8dc22570-README.md",
+      "sha256": "7cd2e988c67cfd7d3cd02d6b151cb166b94b4b42dbb28eb7f0f97541793b9657",
+      "bytes": 3565,
+      "originalSha256": "6db479ba794bd46f6de702dd0fef8dde6ea1554d770a28814ddab0a856c474b6",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/vorsorgevollmacht-patientenverfuegung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/vorsorgevollmacht-patientenverfuegung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/ca36302dcb7a-README.md",
+      "target": "documents/ca36302dcb7a-README.md",
+      "sha256": "273e2d14b0131bd80e390a6c910cd42a358d46835e4e186ea3ee5a86386049e4",
+      "bytes": 1075,
+      "originalSha256": "7cab882277fb91158b273dbac8841584885ff37af0119f39ad3fa00d4b7ec2d9",
+      "linkRebasing": [
+        {
+          "from": "CC-BY-4.0.txt",
+          "to": "../../LICENSES/CC-BY-4.0.txt"
+        },
+        {
+          "from": "AGPL-3.0-or-later.txt",
+          "to": "../../LICENSES/AGPL-3.0-or-later.txt"
+        },
+        {
+          "from": "../NOTICE",
+          "to": "../../NOTICE"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/ce2826fefbe4-README.md",
+      "target": "documents/ce2826fefbe4-README.md",
+      "sha256": "3b2365c11863ebc6b4329a9ef9f8a77f982268e928215c50c56ffca16671a86c",
+      "bytes": 3735,
+      "originalSha256": "e94618a6c7557b15ce7724d6c7b5b441e6fcf16e393dfb4bf45f6fb12538608d",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/bautraegervertrag/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/bautraegervertrag/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/d6e589bf2b76-README.md",
+      "target": "documents/d6e589bf2b76-README.md",
+      "sha256": "658a0974a5d807e979a7efca94b60558960242c024249a15ead7c0a69d8b2f75",
+      "bytes": 3480,
+      "originalSha256": "156cf5cb766b935042263cda4497b556f2fc4e3c0b02521629c89b867cc372dd",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/erbausschlagung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/erbausschlagung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/d999a179bc13-README.md",
+      "target": "documents/d999a179bc13-README.md",
+      "sha256": "bc94e30bf62fc8c68b280aedfdd13fde1ddbe73ce52286e5db0f6cf8a4776ead",
+      "bytes": 3556,
+      "originalSha256": "4f432db9db0721d2578032239b1fdb94490a5b7cddbbd8bc374d72124e73c4ac",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/ehevertrag-scheidungsfolgenvereinbarung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/ehevertrag-scheidungsfolgenvereinbarung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/e50e951dc71a-README.md",
+      "target": "documents/e50e951dc71a-README.md",
+      "sha256": "3d35d01cd462db9a1f6cfa38d146b391d6429d3e6f04427e3da7fc9be7b873d6",
+      "bytes": 3722,
+      "originalSha256": "c8ef365062acc3456e82c5ec4d8d5e36503acaa627e20a148b9d3ef64a582d16",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/erbscheinsantrag-nachlass/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/erbscheinsantrag-nachlass/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/eb4b02911378-README.md",
+      "target": "documents/eb4b02911378-README.md",
+      "sha256": "8a378ff3716bd6dd02ea8c342c334636f4fb948983ecd1cd91376144fadcfbee",
+      "bytes": 3882,
+      "originalSha256": "851a27b6100372cdd1ec5e8bee8e5095b387ccab7991e39ef3257eef0f18b8a9",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/schenkungsvertrag-uebertragungsvertrag/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/schenkungsvertrag-uebertragungsvertrag/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/f013f7ae2cc4-README.md",
+      "target": "documents/f013f7ae2cc4-README.md",
+      "sha256": "976162da35bf85ecb4dd7e43678255ca520e95ae8396d161dd18fce16e53d529",
+      "bytes": 3522,
+      "originalSha256": "8db5baf23ccac8625eb74e231787a77ceffc0f91e21d225305374909d2ed6677",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/grundschuld-hypothekenbestellung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/grundschuld-hypothekenbestellung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/documents/f01f030426fc-README.md",
+      "target": "documents/f01f030426fc-README.md",
+      "sha256": "c7a414e0db76271f67d54097a743e82f80007a3eb45b2f384694b922683715e9",
+      "bytes": 3527,
+      "originalSha256": "db366ad3714fcb6ed4b348d5da508355aec6825fd154838ea20958c5f29f9952",
+      "linkRebasing": [
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/unterschriftsbeglaubigung/ontology.ttl"
+        },
+        {
+          "from": "ontology.ttl",
+          "to": "../../cases/unterschriftsbeglaubigung/ontology.ttl"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "291d416b73ef4c3a6bf08ed4fdeeef733fb3adbe91be47d1f813d2524edf46ef",
+      "bytes": 4387
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/rules/project-rule-1.md",
+      "target": "rules/project-rule-1.md",
+      "sha256": "7b8cd44b3ba4fbd6b167a5c62595f68a3f2091cee9647843d1ec5c2e69205509",
+      "bytes": 36
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/rules/project-rule-2.md",
+      "target": "rules/project-rule-2.md",
+      "sha256": "70b2f3ff55ac956025229a336614436acc3ad326afb50020ccc084f78c054854",
+      "bytes": 4146,
+      "originalSha256": "d14e7e749495e9ae806d1826f004123384197e480c3f0ed46b2023ce40533df4",
+      "linkRebasing": [
+        {
+          "from": "catalog/nac-baseline.json",
+          "to": "../../catalog/nac-baseline.json"
+        },
+        {
+          "from": "ontology/core.ttl",
+          "to": "../../ontology/core.ttl"
+        },
+        {
+          "from": "LICENSES/README.md",
+          "to": "../../LICENSES/README.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-notariat8-ontology-fea6d30a/rules/project-rule-3.md",
+      "target": "rules/project-rule-3.md",
+      "sha256": "be91aae3514db6d1748ceccaf9df507591fd3d4449e76fd01a85e1450f7d71ea",
+      "bytes": 414,
+      "originalSha256": "44076d794ab55a199282d51f92c118f0e66e1cc67e3c8b242aa9c80235cfb3e9",
+      "linkRebasing": [
+        {
+          "from": "rdf/knowledge.ttl",
+          "to": "../documents/9f517efa4bab-knowledge.ttl"
+        },
+        {
+          "from": "rdf/README.md",
+          "to": "../documents/a62ee4866b84-README.md"
+        }
+      ]
+    }
+  ],
+  "linkNormalization": "Relative links rebased for the project-owned location. Unpublished historical sources remain text references. originalSha256 retains the verified imported-byte digest."
+}
