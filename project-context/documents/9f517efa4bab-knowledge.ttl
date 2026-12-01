@@ -1,0 +1,277 @@
+@prefix lp: <urn:local-project:vocab:> .
+@prefix pc: <urn:pc-setup:vocab:> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:AGENTS.md-rdf-start-guidance> a pc:StartupGuidance ;
+    pc:content "{{rule:project-rule-1}}{{rule:project-rule-2}}{{rule:project-rule-3}}" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:skill:local-workflow> a pc:Skill ;
+    rdfs:label "ontology" ;
+    lp:document <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:AGENTS.md>,
+        <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:README.md>,
+        <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:docs%2Farchitekturentscheidung-2026-09-26.md>,
+        <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:docs%2Feditor-datenvertrag.md> ;
+    pc:description "Local project instructions and active documentation" ;
+    pc:identifier "local-workflow" ;
+    pc:reusesRule <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:rule:project-rule-1>,
+        <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:rule:project-rule-2>,
+        <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:rule:project-rule-3> ;
+    pc:scope <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> ;
+    pc:trigger "Work in ontology" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:decision:project-rule-1> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-1" ;
+    pc:sequence 1 ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:decision:project-rule-2> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-2" ;
+    pc:sequence 2 ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:decision:project-rule-3> a pc:ReviewDecision ;
+    pc:decision "preserve-user-authorized-migration" ;
+    pc:ruleId "project-rule-3" ;
+    pc:sequence 3 ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:AGENTS.md> a pc:KnowledgeDocument ;
+    pc:content """# Codex RDF-Einstieg
+
+Für bestehende und neue lokale Projekte unter C:/of/srv vor fachlicher Arbeit das MCP-Werkzeug pc_setup_rules.get_applicable_rules mit dem tatsächlichen absoluten Projektpfad als project und local: true aufrufen. Aufgaben-Tokens aus taskCatalog wählen; bei relevantem Aufgaben-, Datei- oder Regelwechsel erneut abrufen. Vollständiger Startvertrag: `C:\\of\\srv\\gitlab\\ofunk\\pc-setup\\instructions.ttl`.
+Regeln im normalen Projektbetrieb ausschließlich über diesen Dienst abrufen; kein direktes RDF-Einlesen, kein direkter Auswerter und kein automatischer Fallback. Bei fehlendem MCP, ok:false oder Dienstfehler die betroffene Arbeit zurückstellen und den Fehler benennen. Direkter RDF-Zugriff nur für ausdrücklich beauftragte Regelpflege, Validierung oder Diagnose.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "AGENTS.md" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:README.md> a pc:KnowledgeDocument ;
+    pc:content """# Notariats-Ontologie für NaC
+
+## Verbindlicher lokaler Projektbetrieb (17.10.2026)
+
+Der aktuelle Projektordner unter `C:\\of\\srv` ist der maßgebliche Arbeitsstand. Entwicklung, Prüfung und lokale Bereitstellung benötigen weder Git noch ein `.git`-Verzeichnis. Der Projektstamm liegt außerhalb von OneDrive; automatische Cloud-Synchronisierung und OneDrive-Dateiversionen sind für neue Änderungen nicht eingerichtet. Eine unabhängige Sicherung und Wiederherstellbarkeit sind noch nicht nachgewiesen.
+
+Gespeicherte Ergebnisse und passende lokale Prüfungen schließen lokale Arbeit vollständig ab. Commit, Branch, Push, Pull Request, Remote-Parität, CI und Cloud-Deployment sind keine allgemeine Abschlussbedingung. GitHub/GitLab-Zugänge bleiben benutzerbezogen erhalten; Fetch, Pull, Push, PR/MR und Veröffentlichung erfolgen ausschließlich auf ausdrücklichen Auftrag. Bei einer beauftragten Veröffentlichung gelten zusätzlich die jeweiligen Sicherheits-, Fach-, Lizenz- und Providerprüfungen.
+
+Diese Betriebsregel ersetzt frühere GitOps-, GitHub-first-, Commit-/Push- und obligatorische Hosting-Vorgaben in diesem Projekt. Historische Git-Hashes, Quellen-URLs und befristete Release-Nachweise bleiben Herkunftsnachweise; sie sind keine Voraussetzung für normale lokale Entwicklung. Fachliche und rechtliche Freigaben bleiben erhalten. Vorhandene Release-/Cloudwerkzeuge sind optionale Veröffentlichungspfade; ihre Git-gebundenen Sicherheitsprüfungen dürfen nicht als lokale Entwicklungsfreigabe umgangen werden.
+
+Dieses Repository pflegt eine **fallbezogene Ontologie für deutsche Notariate**. Es ist derzeit privat; eine öffentliche Webadresse wird später festgelegt. Für jeden der 20 NaC-Fälle gibt es eine [Turtle-Ontologie und eine Mermaid-Sicht](../../cases/README.md). Das gemeinsame [Vokabular](../../ontology/core.ttl) definiert die Bausteine und Beziehungen. Die [Forschungs- und Architekturentscheidung](../../docs/architekturentscheidung-2026-09-26.md) erklärt den Bezug zu NaC.
+
+**Verbindlicher Startumfang:** genau die [20 kanonischen NaC-Vorgangsarten](../../catalog/nac-baseline.json). Die zwei historischen NaC-Aliase zählen nicht dazu. Zusätzliche Arten werden in diesem Stand nicht aufgenommen. Das ist keine vollständige Taxonomie aller denkbaren notariellen Tätigkeiten und keine rechtliche Freigabe.
+
+```mermaid
+flowchart LR
+    Recht[Rechtsquelle] -->|begründet| Typ[Vorgangsart / stabiler Begriff]
+    Typ -->|hat NaC-ID| NaC[NaC-Usecase und lokaler KG]
+    Typ -->|kann referenzieren| BPMN[BPMN-Prozessmodell]
+    Typ -->|wird künftig geprüft durch| SHACL[SHACL-Shape]
+    Typ -->|gehört zu| Bereich[Fachbereich]
+    Mermaid[Mermaid-Übersicht] -. visualisiert .-> Typ
+```
+
+## Dateien und Zuständigkeit
+
+| Datei | Zweck |
+| --- | --- |
+| [ontology/core.ttl](../../ontology/core.ttl) | Fachklassen und Eigenschaften; maschinenlesbares Vokabular |
+| [catalog/nac-usecases.ttl](../../catalog/nac-usecases.ttl) | NaC-Basiskatalog mit stabilen `BusinessCaseTypeId`-Werten |
+| [catalog/nac-baseline.json](../../catalog/nac-baseline.json) | Festgeschriebener 20-ID-Abgleich mit NaC |
+| [cases/README.md](../../cases/README.md) | Einstieg zu allen 20 fallbezogenen TTL-Dateien und Mermaid-Diagrammen |
+| [docs/architekturentscheidung-2026-09-26.md](../../docs/architekturentscheidung-2026-09-26.md) | Quellen, Alternativen, Grenzen, Integrationsplan |
+
+Die lokale und GitHub-CI-Prüfung lautet nach Installation von [requirements.txt](../../requirements.txt): `python scripts/validate_catalog.py`, `python scripts/validate_cases.py` und `python scripts/render_case_docs.py --check`. Sie prüft Turtle-Syntax, exakt 20 Fallmodule, ihre fachlichen Knotentypen, Beziehungen und die Synchronität der Mermaid-Seiten. Mit `--nac-root <Pfad-zum-NaC-Checkout>` können Katalog und Fallmodule zusätzlich gegen den gepinnten NaC-Stand geprüft werden. Die fachliche Prüfung bleibt ein eigener Review-Schritt.
+
+## Im Browser bearbeiten
+
+Die Editor-Anwendung wird ausschließlich in [ontologie8/editor8](https://github.com/ontologie8/editor8) gepflegt. Dieses Repository enthält die führenden Fachmodelle und deren Datenwerkzeuge. Für lokale Entwicklung den Editor aus editor8 starten und diesen Checkout ausdrücklich als `EDITOR8_DATA_ROOT` angeben. Im Cloudbetrieb bezeichnet `GITHUB_REPOSITORY=notariat8/ontology` das Datenziel. Installation, Anmeldung, Hosting und Softwaretests stehen im Editorprojekt.
+
+Der [Datenvertrag](../../docs/editor-datenvertrag.md) legt Pfade, Versionsbindung und Review fest. Ein Softwaretest oder ein gespeicherter Entwurf ersetzt keine notarielle Fachprüfung.
+
+Die Ontologie beschreibt **was** eine Vorgangsart ist und welche Angabenfragen, Dokumenttypen, Entscheidungen, Prüfgates und Nachweistypen ihre Vorlage enthält. Die Fallmodule übernehmen deren gerichtete Beziehungen aus NaC und sind hier die Pflegequelle. NaC-BPMN beschreibt **wie** ein bestimmter Ablauf verläuft. Mermaid wird aus Turtle erzeugt. SHACL soll später Qualitätsregeln für Turtle-Daten prüfen. Laufende Akten, Personendaten und Dokumentinhalte gehören nicht in dieses GitHub-Repository.
+
+## Zuständigkeit und Pflege
+
+NaC pflegt den führenden Usecase-Katalog über GitOps. Änderungen an diesem RDF-Katalog erfolgen über Issue, Branch, Pull Request, Prüfung und dokumentierte Freigabe. Notarinnen und Notare übernehmen die fachliche Reviewer-Rolle für Begriffe, Rechtsquellen und fachliche Beziehungen; die technische Pflege und der NaC-Abgleich liegen im GitOps-Prozess. Die konkreten Reviewer-Konten sind noch nicht benannt. Der [PR-Vordruck](../../.github/pull_request_template.md) hält die Nachweise fest.
+
+Für einen Fall die jeweilige [Turtle-Datei](../../cases/README.md) ändern und mit `python scripts/render_case_docs.py --write` die Mermaid-Sicht aktualisieren. Der erstmalige Import aus NaC ist in [bootstrap_from_nac.py](../../scripts/bootstrap_from_nac.py) reproduzierbar dokumentiert; das Skript überschreibt bestehende Fallontologien absichtlich nicht. Die aus NaC übernommenen `open`-Angaben sind **Vorlagenfragen**, keine Daten oder Status realer Mandate. Die 20 Module wurden noch nicht notariell fachgeprüft.
+
+Die in Turtle verwendete IRI-Basis `https://notariat8.github.io/ontology/id/` ist derzeit ein **technischer Bezeichner aus dem ersten Stand**, keine beschlossene Webadresse oder nachgewiesene Website. Die Entscheidung über Auflösung und Hosting wird später getroffen. Bis dahin sind die Git-Dateien der Abrufpfad; eine Änderung der IRI-Basis wäre eine bewusste Migration.
+
+## Lizenz und weiterer Ausbau
+
+Wie bei NaC stehen fachliche Inhalte und Diagramme unter `CC-BY-4.0`, ausführbare Validatoren unter `AGPL-3.0-or-later`; siehe [Lizenzzuordnung](../../LICENSES/README.md) und [Herkunftshinweis](../../NOTICE). SHACL-Core-Shapes können später für diese 20 Fälle ergänzt werden. Eine Erweiterung über die 20 Fälle hinaus braucht eine neue gemeinsame Umfangsentscheidung mit NaC.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "README.md" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:docs%2Farchitekturentscheidung-2026-09-26.md> a pc:KnowledgeDocument ;
+    pc:content """# Forschungsstand und Architekturentscheidung (26.09.2026)
+
+## Fragestellung und Urteil
+
+Für ein öffentliches, menschen- und maschinenlesbares Verzeichnis notarieller **Vorgangsarten** ist ein kleines RDF-Vokabular in Turtle plus SKOS-Katalog in GitHub sinnvoll. Die vorgeschlagene Mermaid-Sicht hilft bei Review und Einstieg. Für verbindliche Prozesslogik ist sie ungeeignet; NaC nutzt dafür bereits BPMN 2.0. SHACL Core ist die geeignete spätere Prüfschicht für Katalogdaten. Eine große OWL-Axiomatik, ein Graphserver oder ein zweiter Workflow-Editor sind jetzt nicht begründet.
+
+**Entscheidung:** Dieses Repository wird ein eigenständiger, versionierter *Typenkatalog und Fachwortschatz*. NaC bleibt vorerst führend für vorhandene `BusinessCaseTypeId`-Werte, usecase-lokale Knowledge Graphs und BPMN-Prozesse. Ob der Katalog später selbst führend werden soll, ist eine bewusste, noch offene Migration mit NaC-Änderung, nicht eine implizite Folge dieses Repositories.
+
+## Verifizierter Ist-Stand in NaC
+
+Lokaler NaC-Checkout am 26.09.2026: Commit `d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b` auf `codex/748-bff-request-log-triage`; der Checkout enthält fremde, uncommittete Dateien und wurde nur gelesen. Dieser Befund ist ein **lokaler Snapshot**, kein Live-Beleg für `origin/main`.
+
+| NaC-Quelle | Befund | Konsequenz |
+| --- | --- | --- |
+| [`AGENTS.md`](https://github.com/notariat8/NaC/blob/d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b/AGENTS.md), Abschnitt „Fachliche Prozessmodelle“ | BPMN 2.0 ist `first`; `bpmn-js` ist als Editor geplant. | Hier keine konkurrierenden Ablaufdiagramme als Prozessquelle pflegen. |
+| [`bpmn/README.md`](https://github.com/notariat8/NaC/blob/d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b/bpmn/README.md) | BPMN-Dateien sind fachliche Prozessquelle; Mermaid ist nur zusätzliche Übersicht. | Mermaid zeigt Ontologie und Navigation, nicht Gates/Sequenz als Norm. |
+| [`usecases/README.md`](https://github.com/notariat8/NaC/blob/d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b/usecases/README.md) | 20 kanonische Usecases, 2 historische Starter-Aliase und ein weiterer Backlog; usecase-lokale KG-Dateien. | Die 20 kanonischen Slugs sind die erste Identitätsmenge. |
+| [`workflows/contracts/notarial-process-ontology.contract.json`](https://github.com/notariat8/NaC/blob/d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b/workflows/contracts/notarial-process-ontology.contract.json) | Ein „process ontology contract“ existiert bereits: 20 IDs, Klassen, Phasen, SharePoint-Projektion, Offline-Grenzen. | Terminologie und Identitäten abgleichen; keine parallele Runtime-Wahrheit schaffen. |
+| [`docs/de/architecture/notarial-process-ontology-contract.md`](https://github.com/notariat8/NaC/blob/d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b/docs/de/architecture/notarial-process-ontology-contract.md) | Der Usecase-Katalog bleibt führend; `Vorgangsartenregister` ist eine Runtime-Projektion; Ontologie kein Runtime-Store. | Diese neue RDF-Ontologie zunächst als austauschbares Referenzvokabular anbinden. |
+| [`docs/de/architecture/notarial-deep-process-candidate-routing.md`](https://github.com/notariat8/NaC/blob/d92b47e0a67b6e5bc2f4387742c84ddfe9d2518b/docs/de/architecture/notarial-deep-process-candidate-routing.md) | Tiefe BPMN-/Ontologie-Modellierung wird selektiv geroutet; nicht alle Fälle gleichzeitig. | Breiter dünner Katalog, tiefe Modellierung nach Priorität. |
+
+**Wichtig:** NaC verwendet „Ontologie“ bereits für einen JSON-basierten Produktmodell- und Projektionsvertrag. Das ist keine Turtle/OWL-Ontologie und macht einen interoperablen RDF-Fachwortschatz nicht überflüssig. Eine zweite, unabhängig gepflegte Liste der 20 IDs wäre dagegen redundant. Deshalb brauchen beide Repositories eine automatische Identitäts- und Linkprüfung, bevor ein Release als NaC-kompatibel gilt.
+
+## BPMN, Ontologie, SHACL und Mermaid
+
+| Artefakt | Beantwortet | Autoritative Rolle |
+| --- | --- | --- |
+| SKOS/RDF/Turtle | Welche Vorgangsart ist gemeint? Welche Fachbegriffe, Identitäten, Quellen und Beziehungen gelten? | Fachwortschatz und Katalog |
+| BPMN 2.0 | Welche Aktivitäten, Rollen, Ereignisse, Verzweigungen und Übergaben bilden einen Prozess? | NaC-Prozessquelle |
+| SHACL Core | Sind für einen Katalogeintrag Pflichtangaben, Kardinalitäten und Werteformen erfüllt? | Validierungsregel für RDF-Daten |
+| Mermaid | Wie sieht die Struktur schnell lesbar aus? | Abgeleitete menschliche Übersicht |
+
+Die [OMG-BPMN-Spezifikation](https://www.omg.org/spec/BPMN/2.0.2/) liefert eine normative Prozessnotation samt maschinenlesbaren Metamodellen. [SKOS](https://www.w3.org/TR/skos-reference/) unterstützt kontrollierte Begriffe mit stabilen IRIs und Labels. [Turtle](https://www.w3.org/TR/turtle/) ist eine gut lesbare RDF-Syntax. [SHACL](https://www.w3.org/TR/shacl/) prüft RDF-Graphen gegen Shapes. Aus diesen unterschiedlichen Semantiken folgt: **Die Ontologie ergänzt BPMN; sie ersetzt es nicht.** Ein OWL-Klassenausdruck definiert beispielsweise keinen verbindlichen Sequenzfluss oder menschlichen Freigabeschritt. Ein BPMN-Gateway definiert umgekehrt keine wiederverwendbare Fachidentität eines Vorgangstyps.
+
+## Alternativen geprüft
+
+| Ansatz | Vorteil | Nachteil im NaC-Kontext | Bewertung |
+| --- | --- | --- | --- |
+| Nur NaC-BPMN und lokale KG-JSON | Keine zusätzliche Pflegefläche | Kein unabhängiger, interoperabler Fachkatalog; Klassifikation und Begriffsbeziehungen verstreut | Für Abläufe behalten, für Katalog nicht ausreichend |
+| Nur Markdown/YAML/JSON-Schema | Einfacher Einstieg und Validierung | Keine standardisierten RDF-IRIs/Linked-Data-Beziehungen; spätere Graphintegration braucht eigene Konvertierung | Gute UI-/Exportformate, nicht kanonisches Vokabular |
+| Turtle + SKOS + wenig RDFS/OWL + später SHACL | Stabile Begriffe, Standardformate, Git-Diff, maschinenlesbar | Lernkurve und doppelte IDs ohne Synchronisationsprüfung | **Empfohlen** |
+| Vollständige OWL-Ontologie mit Reasoner/Triplestore | Mächtige Inferenz und Abfragen | Hohe Modellierungs- und Betriebsfolgen; keine belegte NaC-Laufzeitanforderung | Aufschieben bis konkrete Abfragefälle vorliegen |
+| Mermaid als Hauptmodell | Leicht im GitHub-README sichtbar | Keine RDF-Semantik und keine BPMN-Konformität | Nur Lesesicht |
+
+## Umfang: „alle denkbaren Geschäftsvorfälle“
+
+Das lässt sich am ersten Tag nicht als vollständig behaupten. [§ 20 BNotO](https://www.gesetze-im-internet.de/bnoto/__20.html) nennt neben Beurkundungen und Beglaubigungen weitere Amtstätigkeiten; [BeurkG](https://www.gesetze-im-internet.de/beurkg/) und [NotAktVV](https://www.gesetze-im-internet.de/notaktvv/) regeln weitere Sachverhalte. NaC katalogisiert aktuell 20 kanonische Usecases und nennt weitere Kandidaten. Daraus folgt ein **offener, erweiterbarer Katalog** mit dokumentierten Abdeckungsgrenzen.
+
+Empfohlene Erfassung: erst Amtsgeschäft und Fachbereich trennen, dann konkrete Vorgangsarten; je Art Identität, deutsche Vorzugsbezeichnung, Definition, Rechtsquelle mit Stand, NaC-ID falls vorhanden, Status (`entwurf`, `fachlich geprüft`, `veraltet`) und optional BPMN-Zeiger. Noch nicht fachlich geprüfte Einträge nicht als vollständige Rechtsauskunft präsentieren. Interne Kanzleiprozesse wie Buchhaltung und Onboarding sind gesonderte Betriebsprozesse, keine neue notarielle Amtstätigkeit.
+
+## GitHub-Veröffentlichung und NaC-Anschluss
+
+1. **Git als Review-Quelle:** Turtle und Dokumentation per Pull Request mit fachlichem Review pflegen. Public Repo nur mit abstrakten Typdaten; keine Mandats-, Beteiligten-, Akten- oder Secret-Werte. NaC selbst verbietet Mandatswerte im Repository.
+2. **Stabile IRIs:** Die gewählte `https://notariat8.github.io/ontology/id/`-Basis braucht GitHub Pages oder eine andere tatsächlich erreichbare Auflösung. Vor Freigabe der ersten stabilen Version URLs, `text/turtle`-Abruf und Weiterleitungsstrategie testen. GitHub Pages kann statische Dateien hosten, bietet aber keinen SPARQL-Endpunkt und keine serverseitige Inhaltsaushandlung. Diese Fähigkeiten sind derzeit nicht erforderlich. [GitHub-Pages-Dokumentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+3. **Maschinenzugriff:** Versionierte Turtle-Dateien und optional ein statischer Gesamt-Export. Für Menschen README, Begriffsliste und Mermaid; für Maschinen Turtle und später SHACL. Ein statisch generiertes HTML-Portal wäre erst bei wachsendem Katalog sinnvoll.
+4. **NaC-Abgleich:** `BusinessCaseTypeId` exakt gleich dem NaC-Slug; 20:20-Abgleich, keine Alias-Duplikate. BPMN-Zeiger nur auf existierende Modelle. Ein NaC-Release sollte eine konkrete Ontologie-Version binden und auf Änderungen prüfen. Erst nach Integration in NaC darf ein Agent den Katalog als Orientierung für Workflows verwenden; verbindliche Gates bleiben in NaC-Policy und BPMN.
+5. **SHACL:** Später Shapes für eindeutige NaC-ID, genau ein deutsches `skos:prefLabel`, Fachbereich, definierte Statuswerte und Quellenangaben. Shapes getrennt vom Fachvokabular versionieren; Syntax- und Datenvalidierung in CI. Juristische Richtigkeit oder Freigabe kann SHACL allein nicht beweisen.
+6. **Lizenz und Governance:** Vor öffentlichem Release die Lizenz ausdrücklich entscheiden. NaCs CC-BY-4.0 für Dokumentation und AGPL-3.0-or-later für Code gelten nicht automatisch für dieses Repository. [GitHubs Lizenzhinweise](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
+
+## Offene Entscheidungen
+
+- Wer ist fachlicher Owner und wer prüft neue Rechtsbegriffe und Rechtsquellen?
+- Wird dieses Repo dauerhaft ein abgeleiteter, versionierter Katalog oder nach abgestimmter Migration die führende Quelle für `BusinessCaseTypeId`? Bis dahin ist NaC führend.
+- Welche Lizenz und welche unveränderliche IRI-/Pages-Domain sollen vor dem ersten öffentlichen Release gelten?
+- Welche noch nicht katalogisierten Amtstätigkeiten haben Priorität? Der Anspruch „alle“ braucht eine explizite Abdeckungsmatrix und periodische Rechtsquellenprüfung.
+
+Die externe Quellenlage wurde am 26.09.2026 recherchiert. Rechtsquellen und NaC-Stand müssen vor einer fachlich verbindlichen Veröffentlichung erneut geprüft werden.
+
+## Fortschreibung auf Nutzerentscheidung vom 26.09.2026
+
+Die folgende Entscheidung ersetzt die oben zunächst offenen Punkte für den aktuellen Ausbauschritt:
+
+- **Umfang:** genau die 20 kanonischen NaC-Fälle; keine weitere Aufnahme in diesem Schritt. Die zwei historischen Aliase bleiben ausgeschlossen. Die exakte Menge ist in [`catalog/nac-baseline.json`](../../catalog/nac-baseline.json) festgehalten und wird durch CI geprüft. Der Abgleich mit NaCs GitHub-`main` vom 26.09.2026 (`862c87e1e378657f0066faed1bd36b830be2146d`) ergab dieselben 20 Usecase-Verzeichnisse plus die zwei Aliase.
+- **Führende Pflege:** NaC-GitOps führt die kanonischen Usecases und IDs. Dieses Repository übernimmt einen ausdrücklich versionierten Stand. Änderungen gehen durch Issue, Branch, Pull Request, maschinelle Prüfung und Review. Damit wird die parallele Liste nicht stillschweigend zur zweiten Quelle der Wahrheit.
+- **Fachlicher Review:** Notarinnen und Notare werden Reviewer für Begriffe, Quellen und fachliche Relationen. Ihre konkreten GitHub-Konten und die technische Review-Pflicht im Branchschutz sind noch einzurichten; ohne benannte Reviewer wird keine bereits erfolgte notarielle Prüfung behauptet.
+- **Lizenz:** Wie NaC: fachliches Turtle-Vokabular, Katalog, Dokumentation und Mermaid unter `CC-BY-4.0`; Validatoren und technische Workflows unter `AGPL-3.0-or-later`. Volltexte und Zuordnung stehen in [`LICENSES/`](../../LICENSES/README.md), der NaC-Herkunftshinweis in [`NOTICE`](../../NOTICE).
+- **Webadresse:** wird später entschieden. Die bisherige Turtle-IRI-Basis ist ein technischer Bezeichner, keine veröffentlichte oder beschlossene Website. Auflösung und Hosting werden jetzt nicht als Voraussetzung behandelt.
+
+Die ursprüngliche Forschungsfrage nach vollständiger Abdeckung bleibt dokumentiert, ist aber **nicht** der Umfang dieser 20-Fälle-Phase. Auch SHACL bleibt ein späterer Ausbauschritt innerhalb dieser festgelegten Menge.
+
+## Korrektur des Lieferumfangs nach Nutzerfeedback
+
+Ein bloßer 20er-Typenindex und eine Gesamtgrafik erfüllten die ursprüngliche Bitte um eine **hier pflegbare Ontologie** nicht. Für jeden der 20 kanonischen NaC-Fälle liegt deshalb nun unter [`cases/`](../../cases/README.md) ein eigenes Turtle-Modul mit Angabenfragen, Dokumenttypen, Entscheidungspunkten, Prüfgates, Nachweistypen, acht gerichteten Beziehungstypen und den in NaC genannten Rechtsquellen. Die Mermaid-Sicht je Fall wird aus diesem Turtle-Modul erzeugt; Änderungen erfolgen in Turtle. Das gemeinsame Vokabular steht in [`ontology/core.ttl`](../../ontology/core.ttl).
+
+Die Module wurden aus NaCs usecase-lokalen Vorlagengraphen beim festgehaltenen Commit `862c87e1e378657f0066faed1bd36b830be2146d` initialisiert und auf Knoten, Labels, Kanten und Quellverweise abgeglichen. Das ist eine **inhaltstreue Übernahme eines noch offenen NaC-Modellierungsstands**, keine eigenständige notarielle Validierung und keine Aussage über reale Akten. BPMN bleibt für zeitliche Abläufe und Ausführung führend.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/architekturentscheidung-2026-09-26.md" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:document:docs%2Feditor-datenvertrag.md> a pc:KnowledgeDocument ;
+    pc:content """# Anbindung an editor8
+
+Dieses Repository ist die einzige Pflegequelle für die 20 Notar-Fachmodelle. Die Software liegt in [editor8](https://github.com/ontologie8/editor8). Eine gemeinsame Codex-Projektwurzel ist nicht erforderlich.
+
+Der NaC-Adapter Version 1 liest `catalog/nac-baseline.json` mit genau den unveränderten kanonischen `business_case_type_ids`, `catalog/nac-usecases.ttl`, `ontology/core.ttl` und `cases/<id>/ontology.ttl`. Er liest Dateien eines Cloud-Snapshots am gleichen Commit und schlägt begrenzte Änderungen auf eigenen Datenzweigen vor. Falländerungen enthalten Turtle und die erzeugte `README.md`; Vokabularänderungen nur `ontology/core.ttl`. Die Software enthält keine zweite gepflegte Kopie dieses Datensatzes.
+
+`editor_contract_version: 1` ist im JSON künftig optional ergänzbar; sein Fehlen bedeutet den bestehenden Version-1-Vertrag. Die Migration ändert keine Fallkennungen oder fachlichen Turtle-Inhalte. Andere RDF-Schemata verlangen einen eigenen Softwareadapter.
+
+Vor Abnahme weiterhin Katalog-, Fall- und Mermaid-Prüfung ausführen. Fachliche Freigabe benötigt dokumentierte notarielle Prüfung. Anwendungscode, Container und Hosting-Unterlagen dürfen nicht wieder in dieses Datenprojekt aufgenommen werden; die CI prüft diese Grenze.
+
+Die alten Editorzweige bleiben als Herkunft erhalten. Ihre Softwareänderungen werden durch editor8 ersetzt. Die darin vorhandene zusätzliche Fachwortschatzänderung wird als eigener ungeprüfter Datenentwurf erhalten, unabhängig vom Softwarewechsel. Der SOP-Fachzweig bleibt unverändert.
+""" ;
+    pc:mediaType "text/markdown" ;
+    pc:path "docs/editor-datenvertrag.md" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:rule:project-rule-1> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:decision:project-rule-1> ;
+    pc:identifier "project-rule-1" ;
+    pc:mappingStatus "core" ;
+    pc:order 1 ;
+    pc:reviewNumber "1" ;
+    pc:scope <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> ;
+    pc:text """# Regeln für die NaC-Fallontologie
+
+""" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:rule:project-rule-2> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:decision:project-rule-2> ;
+    pc:identifier "project-rule-2" ;
+    pc:mappingStatus "core" ;
+    pc:order 2 ;
+    pc:reviewNumber "2" ;
+    pc:scope <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## Verbindlicher lokaler Projektbetrieb (17.10.2026)
+
+Der aktuelle Projektordner unter `C:\\of\\srv` ist der maßgebliche Arbeitsstand. Entwicklung, Prüfung und lokale Bereitstellung benötigen weder Git noch ein `.git`-Verzeichnis. Der Projektstamm liegt außerhalb von OneDrive; automatische Cloud-Synchronisierung und OneDrive-Dateiversionen sind für neue Änderungen nicht eingerichtet. Eine unabhängige Sicherung und Wiederherstellbarkeit sind noch nicht nachgewiesen.
+
+Gespeicherte Ergebnisse und passende lokale Prüfungen schließen lokale Arbeit vollständig ab. Commit, Branch, Push, Pull Request, Remote-Parität, CI und Cloud-Deployment sind keine allgemeine Abschlussbedingung. GitHub/GitLab-Zugänge bleiben benutzerbezogen erhalten; Fetch, Pull, Push, PR/MR und Veröffentlichung erfolgen ausschließlich auf ausdrücklichen Auftrag. Bei einer beauftragten Veröffentlichung gelten zusätzlich die jeweiligen Sicherheits-, Fach-, Lizenz- und Providerprüfungen.
+
+Diese Betriebsregel ersetzt frühere GitOps-, GitHub-first-, Commit-/Push- und obligatorische Hosting-Vorgaben in diesem Projekt. Historische Git-Hashes, Quellen-URLs und befristete Release-Nachweise bleiben Herkunftsnachweise; sie sind keine Voraussetzung für normale lokale Entwicklung. Fachliche und rechtliche Freigaben bleiben erhalten. Vorhandene Release-/Cloudwerkzeuge sind optionale Veröffentlichungspfade; ihre Git-gebundenen Sicherheitsprüfungen dürfen nicht als lokale Entwicklungsfreigabe umgangen werden.
+
+- Dieses Projekt enthält ausschließlich Notar-Fachmodelle, Katalog, Quellen, fachliche Dokumentation und zugehörige Datenvalidatoren/Generatoren. SaaS-Editor, Oberfläche, Anmeldung und Hosting werden in `ontologie8/editor8` gepflegt. Keinen Editor-Code aus alten Zweigen wieder hier einführen.
+- Beauftragte Arbeit über Repositorygrenzen ist zulässig: Datenvertrag und lokale Prüfnachweise verbinden die Projekte. Zielordner vor jedem Zugriff verifizieren; Software und Fachmodelle getrennt prüfen und liefern. Andere Codex-Chats nur bei ausdrücklicher Nutzerbeauftragung anschreiben.
+
+- Dieses Projekt pflegt genau die 20 kanonischen NaC-Vorgangsarten aus [catalog/nac-baseline.json](../../catalog/nac-baseline.json). Die zwei historischen Aliase sind keine eigenen Fälle. Eine Erweiterung braucht eine ausdrücklich geänderte Umfangsentscheidung.
+- [ontology/core.ttl](../../ontology/core.ttl) und die 20 `cases/<slug>/ontology.ttl` sind die fachliche Pflegequelle. Die Mermaid-Seiten werden mit `python scripts/render_case_docs.py --write` aus Turtle erzeugt und nicht isoliert bearbeitet.
+- NaCs usecase-lokale Knowledge Graphs sind der dokumentierte Ausgangsstand. Neue Änderungen in dieser Ontologie erfolgen hier lokal mit dokumentierter Prüfung und dürfen den NaC-Stand nicht stillschweigend umdeuten. Ein NaC-Abgleich benennt den konkreten lokalen Quellstand mit Dateiprüfsummen oder einen historischen Quellcommit.
+- Die Fallmodule enthalten ausschließlich Typen, Fragen, Dokumentarten, Entscheidungen, Gates, Nachweisarten und Beziehungen. Keine realen Aktenwerte, Personen- oder Dokumentinhalte, Secrets oder Laufzeitstatus in Git speichern.
+- BPMN in NaC bleibt Quelle für den Prozessablauf. Mermaid visualisiert den Fachgraphen und ist kein BPMN-Ersatz.
+- Vor einer **fachlichen Freigabe** von Begriffen, Rechtsquellen und Beziehungen ist eine dokumentierte Prüfung durch eine Notarin oder einen Notar erforderlich. Ein technischer Validator ersetzt diese Prüfung nicht. Ein inhaltstreuer Erstimport aus NaC darf als ausdrücklich ungeprüfter Entwurf gepflegt werden, ohne als fachlich freigegeben zu gelten.
+- Änderungen lokal mit Begründung, Quellenstand und Prüfnachweis pflegen. Vor Abnahme `python scripts/validate_catalog.py`, `python scripts/validate_cases.py` und `python scripts/render_case_docs.py --check` ausführen; bei einem verfügbaren NaC-Checkout zusätzlich `--nac-root` für den Erstimport-/Synchronisationsabgleich.
+- Lizenzzuordnung: fachliches Turtle und Diagramme `CC-BY-4.0`, ausführbare Skripte und technische Workflows `AGPL-3.0-or-later` gemäß [LICENSES/README.md](../../LICENSES/README.md).
+
+""" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:rule:project-rule-3> a pc:Rule ;
+    pc:approvedBy <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:decision:project-rule-3> ;
+    pc:identifier "project-rule-3" ;
+    pc:mappingStatus "core" ;
+    pc:order 3 ;
+    pc:reviewNumber "3" ;
+    pc:scope <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:scope:local-project> ;
+    pc:source <urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> ;
+    pc:text """## RDF-Pflegequelle
+
+Diese Regeln und die festgelegten Dokumentationsansichten werden in [rdf/knowledge.ttl](9f517efa4bab-knowledge.ttl) gepflegt. Mit `python scripts/rdf_project.py validate`, `preview`, dann `apply` prüfen und übernehmen; siehe [rdf/README.md](a62ee4866b84-README.md). Nativer Code, Fachmodelle, Daten, bestehende Dokumentgeneratoren und private Laufzeitdateien behalten ihr Format und ihre eigene Pflegequelle.
+""" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:scope:local-project> a pc:Scope ;
+    rdfs:label "ontology" .
+
+<urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:source:rdf%2Fknowledge.ttl> a pc:Source ;
+    pc:path "rdf/knowledge.ttl" ;
+    pc:sha256 "0000000000000000000000000000000000000000000000000000000000000000" .

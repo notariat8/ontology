@@ -1,0 +1,329 @@
+{
+  "scope": "D:\\srv\\github\\ofunk\\notariat8\\ontology",
+  "id": "github-ofunk-notariat8-ontology-fea6d30a",
+  "documents": [
+    {
+      "documentId": "0025571cf56d2c13e48c170b8e5450136f7fcd1f48789a57f2b95a030a5de0fb",
+      "revision": "f7d2ae71239b85e1320e8d14049d28fc6485083a9d74d983454eea9ac35ca49c",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\.github\\pull_request_template.md",
+      "path": "documents/0025571cf56d-pull_request_template.md",
+      "originalContentHash": "e0ee9fd122163bc1f5974d29d10068fc96c4cc84b643ee261edd984041671c38"
+    },
+    {
+      "documentId": "b61f074c46c05da879555164bc443a5de881bd8006bdf04f5d52eac69f6ae71f",
+      "revision": "113db624b1910b9f514a8c66af06faee63395e68a69f01c1ad3c2d3e7e11260a",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\AGENTS.md",
+      "path": "documents/b61f074c46c0-AGENTS.md",
+      "originalContentHash": "43ae85b3914272d8a6d4587156e1728d76be9b21f06c979b9218813183db767b"
+    },
+    {
+      "documentId": "5590f9e41a446dab0d57b67c2be67dc2aaeaf4c027b706db5746dfd2de8badac",
+      "revision": "43e9469ed1bd2054ef8d858a40e4577c6f8cae319ed9ba575cdda195a2d50f50",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\adoption-familienrechtliche-erklaerungen\\README.md",
+      "path": "documents/5590f9e41a44-README.md",
+      "originalContentHash": "24f63fa23026b37eafc5ebc249785a34d4a3f448dcb75208da69fa77d2e31e1f"
+    },
+    {
+      "documentId": "ce2826fefbe45b658ddb33528fba053bdb073f9a9e828f1184ce53dd57ed491a",
+      "revision": "2fd9400fada93c4638f99a1bddc2596600b222812b2a03d3e8350fa35ee19794",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\bautraegervertrag\\README.md",
+      "path": "documents/ce2826fefbe4-README.md",
+      "originalContentHash": "20aa6faeb79de9b9c813685d6940384b9c1f770e23c2374cc295763450e1d9d3"
+    },
+    {
+      "documentId": "d999a179bc131b2f9cc62bba82ab54e000e2088e7aed5f27efea5360bcfe5c9d",
+      "revision": "c744efb5197919d4eef1a404b20bc9b4979e860ea1d01be54394ec0f9de652ff",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\ehevertrag-scheidungsfolgenvereinbarung\\README.md",
+      "path": "documents/d999a179bc13-README.md",
+      "originalContentHash": "a5a06dbc3d836fe4d5a19157d1a02a9ced44f51707ef607938fa5e3c3109f86b"
+    },
+    {
+      "documentId": "d6e589bf2b7658281481d5d194ff9719af40d6662764dea772dec9edd2f56fea",
+      "revision": "795a2edb943ddb163b1fb8bdef3057fb3106ca62a3bc02706508e9582ab693e1",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\erbausschlagung\\README.md",
+      "path": "documents/d6e589bf2b76-README.md",
+      "originalContentHash": "bbe97d92853a90a54e71c2d07c9ba181661106c126f671001f4f2d45632e3337"
+    },
+    {
+      "documentId": "e50e951dc71a52b5a8962a8b8d43faccaa9f3d603b6a2abfc73f843d6d549fd4",
+      "revision": "8a16908eb7c1246ad4c82dfc741de43e5d36515d16ad2315951ffa8b09bd74bc",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\erbscheinsantrag-nachlass\\README.md",
+      "path": "documents/e50e951dc71a-README.md",
+      "originalContentHash": "ac6a8ed01d51c3fb780d7da7c312886444c413870d9cc26a1d5b847e7077dcd1"
+    },
+    {
+      "documentId": "5f45e9120bf2fa3b535f1170256aa600ab0a096cfbf6af77c700e442a65db5aa",
+      "revision": "8351a783c2b76f57fc89435af2847ebe0291d28cda7a8dc39143c592cafa152d",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\geschaeftsanteilsuebertragung-gmbh\\README.md",
+      "path": "documents/5f45e9120bf2-README.md",
+      "originalContentHash": "fde4d788dfcd13011e5f522474d4a488e98a9e4b36d1b03a6cbe2b7e1f513fe0"
+    },
+    {
+      "documentId": "1fd282632e6767593f0c27afd8ac51824d8f5bd93cf080b2cef7916399ba5f03",
+      "revision": "1c1042f3e5daf7e330b85f415bf9bb9c8794fec1ac1be91396de943eefffa4b9",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\gesellschafterbeschluss-gmbh-ug\\README.md",
+      "path": "documents/1fd282632e67-README.md",
+      "originalContentHash": "e0f4c7f40a9ddf361df41f074ddf3d570ad102dff2561ecffca6321db795cda2"
+    },
+    {
+      "documentId": "f013f7ae2cc4d7821e773596f7c30da0f3d9c5addb3ff57fca7d8fdea3f02c3b",
+      "revision": "ecb63ecf52c852ee9ec31a0b02b6bcf4f552fb726b07d9cb143a8d4660b8ccdb",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\grundschuld-hypothekenbestellung\\README.md",
+      "path": "documents/f013f7ae2cc4-README.md",
+      "originalContentHash": "e66567e313cf1afcaa3156162d4e0d1616f21afd7df36fd55ccf6442342cb99d"
+    },
+    {
+      "documentId": "54577339e9388da0ceeae28463ea3a45b62f61091f2edd68839c57954eb79476",
+      "revision": "a798275b3709befdca79d522bb5f199ed149e10d375d1575d04d2c1b7bdecb10",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\handelsregisteranmeldung\\README.md",
+      "path": "documents/54577339e938-README.md",
+      "originalContentHash": "389506524482038e1aff8745c6070a9882789bd569c0997086d91abda060244b"
+    },
+    {
+      "documentId": "291f31cb6b30abb302320c6a2e858b6fc13b6d4c109f2ad0a845232f7ef2a8b8",
+      "revision": "42055904f4d7b1054f2fa909855b17887ec335884fc54745278cc63ccadd2c9a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\immobilienkaufvertrag\\README.md",
+      "path": "documents/291f31cb6b30-README.md",
+      "originalContentHash": "6fde340b1fe04f422a6b1350bc02d8ad9f3cb8524720bff5fe5e14f4cb3cca51"
+    },
+    {
+      "documentId": "61f14f416e1bc1b94f32e1d448db95ef3e77e94da365953204d3194b08eb6033",
+      "revision": "42df04ea9464bf34e376bc5a85dc59832b4600535382ba97be8ea2974e353676",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\loeschungsbewilligung-grundbuchloeschung\\README.md",
+      "path": "documents/61f14f416e1b-README.md",
+      "originalContentHash": "a2acdd48e8d9e8df6363f63124d0ba980649c1d62ec4b51c1d2f70e50743db41"
+    },
+    {
+      "documentId": "929127fb999ba2801b2916348abb69026dac2f6c2f9ba6f5fe724d978833c7a6",
+      "revision": "696e4ad9b71a08d539059569a80a191e8abc79d7f7611010b491d97880af91db",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\online-gmbh-gruendung\\README.md",
+      "path": "documents/929127fb999b-README.md",
+      "originalContentHash": "04dabc0fb9cd33d805669cf505f941d1bd5aa1bc683ce9a37e88c02542f4ff65"
+    },
+    {
+      "documentId": "59902de7ac8cbf7e96a25971e6fcff48be974b2f696161f2bb5270c4573f84a7",
+      "revision": "3bdf39b0185f8868666fa130ba4fb8695e13d9d99432d4dec1b1585c0d85e1b2",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\pflichtteilsverzicht-erbverzicht\\README.md",
+      "path": "documents/59902de7ac8c-README.md",
+      "originalContentHash": "2b5dff1c5c06c306cca07d2691a43487401a54d5f7f8e7b11d2cc692021d2882"
+    },
+    {
+      "documentId": "15c33afaf6e6fc68e7f0961410c2c1d5714e4a23632b5e6856374ee539457e79",
+      "revision": "474df5c5d7f7e82cf88dcbe1658a59c4748ccf9f80f99e072cdc8693c9dcc500",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\README.md",
+      "path": "documents/15c33afaf6e6-README.md",
+      "originalContentHash": "fadea61b76be7dfe6499b85d6fd7c6d29bde1e81a08587ac2d68a7a1de9bcf19"
+    },
+    {
+      "documentId": "eb4b029113782b91cfd9ca93d553c1c1d04de6ef7c0405f5f847ccecbeeb19fb",
+      "revision": "9ac9e2fffa132b486c09321e312a5a4b3c2f83f526eefa8b16730e888a4468e9",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\schenkungsvertrag-uebertragungsvertrag\\README.md",
+      "path": "documents/eb4b02911378-README.md",
+      "originalContentHash": "66f16b72c48ae1b70075f3deb216f437874f9c1cc47a41967ebd232d8a1dc803"
+    },
+    {
+      "documentId": "7f7b56d4ce21ba91966b543b8998cd6ede1c4a86c992e5c04649907db11a6f4f",
+      "revision": "d3d026c58c0b9f93abf74166e59e876a978010bfd371687d1486146c01c21f2a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\teilungserklaerung-weg\\README.md",
+      "path": "documents/7f7b56d4ce21-README.md",
+      "originalContentHash": "5ae2ebea2b9b19a0a6930afeac0ac547ac266aded79cf5913d130fb206f7a7c1"
+    },
+    {
+      "documentId": "aa3a63e291f0b18cd67c31da6fdcf705bbc6f92228f62da988f555f13a9cf672",
+      "revision": "d8d20798915b6fd8b868aab62b3ffe3947cc0eacee1f62521d0d266f3b357bb3",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\testament-erbvertrag\\README.md",
+      "path": "documents/aa3a63e291f0-README.md",
+      "originalContentHash": "4e7ef66da4fb0157b548d434ad23bc890cf1f145032a4edaee04b262ac1414c2"
+    },
+    {
+      "documentId": "f01f030426fc0fa2dcd4e47c81fc99ff77ca7f2f98b22153a64f1a41c9cb1d40",
+      "revision": "f4ba59304af6dcef1ec854c5a68d2039457b4d0e47d912025316dc7e4c2aa84c",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\unterschriftsbeglaubigung\\README.md",
+      "path": "documents/f01f030426fc-README.md",
+      "originalContentHash": "9b3b14960a9b60464452c0f3cbf4e9c5082fcd92e9deab2970ce48cec545afd2"
+    },
+    {
+      "documentId": "1b2e65bcd04d0517f594fceed2111d1508f0470fe63b5d464bf8a70e7dacf228",
+      "revision": "aff18ccbb7ea005b67139dbeaa67cbe9e1273f6ff5950014b4f6eca736536b74",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\vereinsregisteranmeldung\\README.md",
+      "path": "documents/1b2e65bcd04d-README.md",
+      "originalContentHash": "0ac8c53d064baf1c9c49c5f4fbddea0c5254935e15223c031d15432037374a9d"
+    },
+    {
+      "documentId": "6dc98560840a63c09bb67175531904f510e7db71836026778fb08f3ff3ce1f14",
+      "revision": "6652c4de7f8ad56960e936a3e0a08ab9e1ed55c176ed13b8b6cbc84bc7451f43",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\vollmacht-immobilien-gesellschaftsgeschaefte\\README.md",
+      "path": "documents/6dc98560840a-README.md",
+      "originalContentHash": "00842ad33ef8b08eab85cb60233da365eb22e3d956c65962ff3313ac1f130f0c"
+    },
+    {
+      "documentId": "c7ea8dc22570ffa830e167cd358f8d42b49e12c32b349a1ae54753f2acd45fb5",
+      "revision": "383df903792f859aa592c11b92ff386da9041e5aeb15766590c940830c34c0b6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\cases\\vorsorgevollmacht-patientenverfuegung\\README.md",
+      "path": "documents/c7ea8dc22570-README.md",
+      "originalContentHash": "ad941a518a69b6221817f763671a208363ff9baa19b056c058f92e68f90936be"
+    },
+    {
+      "documentId": "8a429b8234b21eae406e88da13a1a5cdabbd9a6711d9d056f60734edb6c2e1a0",
+      "revision": "ca85b1fc657f556368ca43a6ac359e9f5785528f75090ad8df225209c14e923a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\docs\\architekturentscheidung-2026-09-26.md",
+      "path": "documents/8a429b8234b2-architekturentscheidung-2026-09-26.md",
+      "originalContentHash": "c6c076ece2ffc5f53712c9d2655ac9e1a1512aa17ecf1bdf0f39efb01d35b102"
+    },
+    {
+      "documentId": "483725383b1c0623f7d8217d562dd77abb30ad224ac77847f1ed7087c59f7ced",
+      "revision": "d30630c5fa48a0e25603b89e29710d34ddb99b74073f7583a9400300180135ea",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\docs\\editor-datenvertrag.md",
+      "path": "documents/483725383b1c-editor-datenvertrag.md",
+      "originalContentHash": "d4bf1ac11be100af4a066d8c0f2bfcd94d49c3e3563b0b541064e9f9d9a14918"
+    },
+    {
+      "documentId": "761e9e6bc56318d7f6231314d4ef5876c3943f7bfc6dc94a2338a48947aa142c",
+      "revision": "4a9551205a52ab92940191b4943dc37c3dfe491b01fd6bb4acbce3c1e2b3b030",
+      "generation": 1,
+      "kind": "startup-anchor",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\instructions.ttl",
+      "path": "documents/761e9e6bc563-instructions.ttl",
+      "originalContentHash": "6a1758f59c10987598168909f009b4527f511e050437ead5607b0e34d33fd084",
+      "historicalSource": true
+    },
+    {
+      "documentId": "ca36302dcb7a054a3d20feab009e64bb64ed53a009d235b9791c06e1c04f460a",
+      "revision": "f904e933691d051004d5653abffbdc7e10c0989045c4e347f3883c5173de7081",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\LICENSES\\README.md",
+      "path": "documents/ca36302dcb7a-README.md",
+      "originalContentHash": "a318fedb694ac8fd0049836bc2d1afcd520b1cc7dce96fd51d9ddd0c6c33dae9"
+    },
+    {
+      "documentId": "9f517efa4baba7055971cc898387219f1e02cbe22331b603687dc0c1290e7dae",
+      "revision": "6a717a9d0710e5da80925be250d66d90235423ddbc7d0ec7ac95e444ba108a72",
+      "generation": 1,
+      "kind": "project-rdf",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\rdf\\knowledge.ttl",
+      "path": "documents/9f517efa4bab-knowledge.ttl",
+      "originalContentHash": "411100f8c46e25548f220fe200091638cf9ae54ca9604f4723ec91701ab3fbf1",
+      "historicalSource": true
+    },
+    {
+      "documentId": "a62ee4866b845c66250d546d609b868d8373488eed3b8cdbb742568246fe17e3",
+      "revision": "5f88f53b898138f4ec407f193c8366b101be9855d45eaa8da13f6254443d48e6",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\rdf\\README.md",
+      "path": "documents/a62ee4866b84-README.md",
+      "originalContentHash": "23d4fc48b1ed4cabfb1c609cb166f1afef21428f49d540c967cd697917924fbe"
+    },
+    {
+      "documentId": "66f7265c5d879bcbea4dd25a22ce1c507b95f1566937d614343bf335a685bbab",
+      "revision": "93d3aad4d3ee1be6b966699f1c2fef255c0c5ab32f05ec9abdffc2f6de0b9e56",
+      "generation": 1,
+      "kind": "project-shapes",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\rdf\\shapes.ttl",
+      "path": "documents/66f7265c5d87-shapes.ttl",
+      "originalContentHash": "722749660a79c434ae71e8a17a2e5b7e7f7c0276a15fb4a4d4eb96e3c7c6111b",
+      "historicalSource": true
+    },
+    {
+      "documentId": "b3c50f78c069c893ab45069ca095324769db3a568d6d94a171776a402715a394",
+      "revision": "343d9d315afbd91b33d0d396cbb788c2c3215a3dea90d0330213828d477dc98a",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\notariat8\\ontology\\README.md",
+      "path": "documents/b3c50f78c069-README.md",
+      "originalContentHash": "6ad0d9d2eb8d406c597a0487fe9cd51e1de44af713bb1f3deb8b8ae4111769fd"
+    }
+  ],
+  "rules": [
+    {
+      "id": "project-rule-1",
+      "label": "project-rule-1",
+      "path": "rules/project-rule-1.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 1,
+      "skill": null
+    },
+    {
+      "id": "project-rule-2",
+      "label": "project-rule-2",
+      "path": "rules/project-rule-2.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 2,
+      "skill": null
+    },
+    {
+      "id": "project-rule-3",
+      "label": "project-rule-3",
+      "path": "rules/project-rule-3.md",
+      "scope": "local-project",
+      "status": "core",
+      "order": 3,
+      "skill": null
+    }
+  ],
+  "skills": [
+    {
+      "id": "local-workflow",
+      "uri": "urn:local-project:github%2Fofunk%2Fnotariat8%2Fontology:skill:local-workflow",
+      "description": "Local project instructions and active documentation",
+      "tasks": [],
+      "pathPrefixes": []
+    }
+  ],
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\notariat8\\ontology"
+  ]
+}
